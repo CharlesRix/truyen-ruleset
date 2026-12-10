@@ -25,7 +25,7 @@ Cần Python 3.8+, không cài thêm thư viện. Định dạng theo chuẩn m�
 ## Cài đặt
 
 ```powershell
-git clone <địa chỉ repo> truyen-ruleset
+git clone https://github.com/CharlesRix/truyen-ruleset.git
 python truyen-ruleset\scripts\cai_dat.py
 ```
 
